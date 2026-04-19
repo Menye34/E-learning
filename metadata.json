@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Learn",
+  "description": "An adaptive e-learning platform designed for unstable network conditions, featuring offline mode, progress syncing, and bandwidth optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
